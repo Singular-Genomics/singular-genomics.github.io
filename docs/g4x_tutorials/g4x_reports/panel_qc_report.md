@@ -1,5 +1,13 @@
 <br>
 
+<style>
+img[src*="/images/g4x_reports/panel_qc_report/"] {
+    width: 650px;
+    max-width: 100%;
+    height: auto;
+}
+</style>
+
 # Panel QC report guide
 
 ---
