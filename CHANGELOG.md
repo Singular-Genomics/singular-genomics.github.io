@@ -1,5 +1,12 @@
 # Changelog
 
+## `v0.5.0` — [2026-12-16]
+
+- Add illustrated panel QC and sample summary report guides under G4X Tutorials, with a reports landing page and navigation links.
+- Explain panel coverage, off-target allowances, gene-level filtering, and interactive probe alignments.
+- Document sample report tabs and clarify cell subsampling, clustering resolution selection, protein co-occurrence scores, and report limitations after G4X-helpers reprocessing.
+- Fix the Seurat and Scanpy installation links in the spatial plotting tutorial.
+
 ## `v0.4.1` — [2026-10-14]
 
 - Update the G4X output directory structure and file references for the v4 OME-TIFF and `g4x-viewer.zarr` layout.
