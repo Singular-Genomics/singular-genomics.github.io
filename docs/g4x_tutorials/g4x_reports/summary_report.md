@@ -150,7 +150,7 @@ The **Transcripts per cell plots** show cells in spatial coordinates and UMAP co
 
 The **Clustering plots** show the same spatial and UMAP views colored by cluster assignment. The automated analysis applies minimal filtering to remove obvious outliers before PCA, Leiden clustering, and UMAP embedding. When multiple clustering resolutions are present, use the clustering-resolution selector to choose which result to display.
 
-The **Differential Gene Expression by Cluster** section lists genes associated with each cluster in the lowest-resolution Leiden clustering result. Use these results to determine whether key spatial clusters are associated with expected marker genes. Navigate the table using the **Next** and **Previous** buttons.
+The **Differential Gene Expression by Cluster** section lists genes associated with each cluster in the selected Leiden clustering result. When multiple clustering resolutions are present, the clustering-resolution selector updates both the clustering plots and this table. Use these results to determine whether key spatial clusters are associated with expected marker genes. Navigate the table using the **Next** and **Previous** buttons.
 
 #### Protein Analysis
 
