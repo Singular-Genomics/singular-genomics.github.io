@@ -25,6 +25,10 @@ You can open the report in either of the following ways:
 
     If the report opens in G4X-viewer, you can review it without navigating away from the current viewer session.
 
+!!! note "Reports after reprocessing"
+
+    G4X-helpers `redemux` and `resegment` do not regenerate the sample summary report or its metrics. When an existing report is available, it is copied into the regenerated G4X-viewer store. Its metrics and analysis results therefore describe the original processing and may differ from the updated transcript assignments, segmentation, or single-cell outputs. Review the updated output files when evaluating reprocessed data.
+
 ## How to use this report
 
 ---
