@@ -162,8 +162,8 @@ The **Protein Core Metrics** section describes high-level statistics for each pr
 
 - **Median Signal:** The median pixel intensity of the on-tissue protein image.
 - **SNR:** The signal-to-noise ratio calculated using the on-tissue signal and off-tissue background.
-- **Fisher Score:** The Fisher's exact test score for co-occurrence between a protein signal and its corresponding RNA target. Not every protein has a corresponding RNA target in the gene panel.
-- **Fisher Background Score:** The Fisher's exact test score for co-occurrence between a protein signal and 25 randomly selected RNA targets.
+- **Fisher Score:** The median odds ratio from Fisher's exact tests of co-occurrence between a protein signal and its corresponding RNA targets that pass the analysis filters. Not every protein has a corresponding RNA target in the gene panel.
+- **Fisher Background Score:** The median odds ratio from Fisher's exact tests of co-occurrence between a protein signal and a random set of RNA targets that are not designated matches for that protein and pass the analysis filters. The default background set contains 25 targets; the score is unavailable if too few eligible targets remain.
 
 The **Protein-Protein Correlation** plot shows the spatial correlation between each pair of on-tissue protein signal channels. Use it to review similarities and differences among protein signal patterns.
 
