@@ -146,7 +146,7 @@ The **Analysis** tab contains **Gene Expression Analysis** and, for multiomics r
 
 ![Gene Expression Analysis showing transcript-abundance plots, clustering controls and plots, and the differential-expression table](../../images/g4x_reports/summary_report/analysis_gene_tab.png)
 
-The **Transcripts per cell plots** show cells in spatial coordinates and UMAP coordinates, colored by transcript abundance. The report subsets these displays to 5,000 cells for interactive usability.
+The **Transcripts per cell plots** show cells in spatial coordinates and UMAP coordinates, colored by transcript abundance. The report subsamples cells in these displays for interactive performance; the maximum number of displayed cells depends on the report version.
 
 The **Clustering plots** show the same spatial and UMAP views colored by cluster assignment. The automated analysis applies minimal filtering to remove obvious outliers before PCA, Leiden clustering, and UMAP embedding. When multiple clustering resolutions are present, use the clustering-resolution selector to choose which result to display.
 
