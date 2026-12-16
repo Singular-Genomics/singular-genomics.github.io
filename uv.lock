@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.10"
 resolution-markers = [
     "python_full_version >= '3.11'",
@@ -679,8 +679,9 @@ wheels = [
 
 [[package]]
 name = "singular-genomics-github-io"
-version = "0.4.1"
+version = "0.5.0"
 source = { virtual = "." }
+default-groups = ["docs"]
 
 [package.dev-dependencies]
 docs = [
