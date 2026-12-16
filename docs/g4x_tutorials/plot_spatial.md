@@ -2,14 +2,14 @@
 
 # Plotting Spatial Data on the G4X
 
-One of the first things you'll want to do with your spatial data is to visualize your data on a spatial plot. [G4X outputs](../g4x_data/output_files/index.md) are designed to make this information easy to access and plot in a variety of ways. With the tables and data structures provided, you can create a variety of spatial visualizations using tools like [Seurat](https://satijalab.org/seurat/articles/install_v5.html) in R or [scanpy](https://scanpy.readthedocs.io/en/stable/index.html) in Python.
+One of the first things you'll want to do with your spatial data is to visualize your data on a spatial plot. [G4X outputs](../g4x_data/output_files/index.md) are designed to make this information easy to access and plot in a variety of ways. With the tables and data structures provided, you can create a variety of spatial visualizations using tools like [Seurat](https://satijalab.org/seurat/articles/install.html) in R or [scanpy](https://scanpy.readthedocs.io/en/stable/index.html) in Python.
 
 <br>
 
 ### Python Visualization
 ---
 
-This brief tutorial uses the scanpy library and assume that you have a working installation of it on your local system. If you do not, please see the [scanpy installation guide](https://scanpy.readthedocs.io/en/stable/getting_started/installation.html) for instructions on how to install it.
+This brief tutorial uses the scanpy library and assume that you have a working installation of it on your local system. If you do not, please see the [scanpy installation guide](https://scanpy.scverse.org/en/stable/installation.html) for instructions on how to install it.
 
 
 #### 1. Import libraries
